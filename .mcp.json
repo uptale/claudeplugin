@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "uptale": {
+            "type": "http",
+            "url": "https://mcp.uptale.io/mcp"
+        }
+    }
+}

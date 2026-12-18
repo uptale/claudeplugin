@@ -1,0 +1,14 @@
+{
+    "name": "uptale",
+    "displayName": "Uptale",
+    "version": "1.0.0",
+    "description": "Build, review and edit Uptale immersive training experiences: workspaces, experiences, scenes, tags, scoring, media and translations.",
+    "author": {
+        "name": "Uptale",
+        "url": "https://www.uptale.io/"
+    },
+    "homepage": "https://www.uptale.io/",
+    "privacyPolicyUrl": "https://www.uptale.io/en/legal/privacy-statement/",
+    "license": "SEE LICENSE IN LICENSE",
+    "keywords": ["training", "immersive learning", "virtual reality", "360", "onboarding"]
+}
