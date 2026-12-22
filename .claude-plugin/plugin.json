@@ -9,6 +9,7 @@
     },
     "homepage": "https://www.uptale.io/",
     "privacyPolicyUrl": "https://www.uptale.io/en/legal/privacy-statement/",
+    "icon": "./.claude-plugin/icon.png",
     "license": "SEE LICENSE IN LICENSE",
     "keywords": ["training", "immersive learning", "virtual reality", "360", "onboarding"]
 }
